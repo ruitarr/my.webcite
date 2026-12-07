@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>What Can I Do? | Access for All</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>What Can I Do?</h1>
+            <p>Small actions can make a big difference.</p>
+            <button id="dyslexia-toggle" type="button">
+                    Enable Dyslexia-Friendly Font
+                </button>
+        </header>
+
+       <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html">About Acessability</a>
+            <a href="index.html#disabilities">Disabilities</a>
+            <a href="what-can-i-do.html">What Can I Do?</a>
+            <a href="qna.html">Q&A</a>
+            <a href="resources.html">Resources</a>
+            <a href="donation.html">Donation Information</a>
+            <a href="room.html">No Decision Without Us</a>
+
+        </nav>
+        </nav>
+        <main>
+            <section class="welcome">
+                <h2>Everyone Can Help Create a More Accessable World</h2>
+                <p>
+                    Accessability isn't only the responsiblity of people
+                    with disabilities. Everyone can help remove barriers
+                    and create more welcoming communities.
+                </p>
+            </section>
+
+            <section>
+                <h2>Listen to Disabled People.</h2>
+                <p>
+                    <b>Everyone's needs are different. Listen when someone
+                    exsplains what works for them, respect their choices,
+                    and avoid assuming you know what they need.</b>
+                </p>
+            </section>
+
+            <section>
+                <h2>At School or Work</h2>
+                <ul>
+                    <li>Support accessable classrooms and workplaces.</li>
+                    <li>Share notes or materials in accessable formats when appropriate.</li>
+                    <li>Include captions in videos and presentation.</li>
+                    <li>Respect accommodations and different ways of partisipating.</li>
+                    <li>Speak up respectfully when you notice an accessability barrier.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Online</h2>
+                <ul>
+                    <li>Add meaningful descriptions to informitive images.</li>
+                    <li>Use captions or transcripts for audio and video.</li>
+                    <li>Choose readable fonts and suffcient color contrast.</li>
+                    <li>Use descriptive links insted of vauge phrases like "click here."</li>
+                    <li>Make sure websites can be navigated using a keyboard.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>In Everyday Life</h2>
+                <ul>
+                    <li>Be patient and respectful when communicating with people with disabilities.</li>
+                    <li>Support businesses and organizations that prioritize accessability.</li>
+                    <li>Advocate for accessable public spaces, transportation, and services.</li>
+                    <li>Learn about different disabilities and the barriers people may face.</li>
+                    <li>Encourage inclusive practices in your community.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>How YOU Can Help</h2>
+                <ul>
+                    <li>Keep ramps, accessable entrances, and pathways clear of obstacles.</li>
+                    <li>Ask before offering help, and respect people's choices about accepting assistance.</li>
+                    <li>Support policies and initiatives that promote accessability and inclusion.</li>
+                    <li>Participate in and support community events, spaces, and activities that are designed to be accessable for everyone.</li>
+                    <li>Educate yourself and others about the importance of accessability and inclusion, and share resources to raise awareness.</li>
+                    <li>Learn about different disabilities and challenge stariotypes.</li>
+                    <li>Advocate for inclusive education, employment, and social opportunities for people with disabilities.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Remember: Ask, Don't Assume</h2>
+                <p>
+                    Helping someone should respect their independence.
+                    Instead of assuming what a person needs, politely ask
+                    whether they would like assistance and respect their answer.
+            </p>
+            </section>
+
+            <section>
+                <h2>Learn More</h2>
+                <p>
+                    For more information about accessability and how to
+                    support people with disabilities, check out my
+                    <a href="links.html">sites used</a> page.
+                </p>   
+            </section>
+            
+            <p><a class="button" href="resources.html">Explore Accessability Resources</a>           
+                                      <a class="button" href="donation.html">Donation Information</a></p>
+            <p><a href="index.html">Back to Home</a></p>
+        </main>
+        <script>
+                const toggleButton = document.getElementById('dyslexia-toggle');
+
+                // Load saved preference
+                if (localStorage.getItem("dyslexicFont") === "enabled") {
+                    document.body.classList.add('OpenDyslexic');
+                    toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                }
+
+                // Toggle font on button click
+                toggleButton.addEventListener("click", function() {
+                    document.body.classList.toggle("OpenDyslexic");
+
+                    if (document.body.classList.contains("OpenDyslexic")) {
+                        localStorage.setItem("dyslexicFont", "enabled");
+                        toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                    } else {
+                        localStorage.setItem("dyslexicFont", "disabled");
+                        toggleButton.textContent = "Enable Dyslexia-Friendly Font";
+                    }
+                });
+            </script>
+</body>
+       <footer class="footer">
+            <p>Access for All | Learning about accessability and inclusion</p>
+            <p>
+                This website was made as a project for a College Compisition 2 assignment
+            </p>
+
+
+
+            <p>                
+                Read my research paper on what accessabilty is and why it's so important <b><a href="essay.html">here</a></b>
+            </p>
+
+            <p>
+                learn more about me <b><a href="about-rui.html"> here </a></b>
+            </p>
+            <i><a href="links.html">information about links and sources used in my paper here</a></i>
+            <p>
+                <i>hey, tips how to better my website? Message me! Ruitarr08@gmail.com</i>
+            </p>
+
+        </footer>
+
+
+    
+</html>

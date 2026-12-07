@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resources | Access for All</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    
+
+        <header class="header-text"> 
+            <h1>Links and Refrences</h1>
+            <button id="dyslexia-toggle" type="button">
+                    Enable Dyslexia-Friendly Font
+            </button>
+        </header>
+
+       <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html">About Acessability</a>
+            <a href="index.html#disabilities">Disabilities</a>
+            <a href="what-can-i-do.html">What Can I Do?</a>
+            <a href="qna.html">Q&A</a>
+            <a href="resources.html">Resources</a>
+            <a href="donation.html">Donation Information</a>
+            <a href="room.html">No Decision Without Us</a>
+
+        </nav>
+        
+        <body>
+
+            <div class="cards">
+                <article class="card">
+                        <h3>Disability Barriers to Inclusion</h3>
+                       <p>https://www.cdc.gov/disability-inclusion/barriers/index.html#cdc_generic_section_2-attitudinal-barriersb</p>
+                </article>
+                <article class="card">
+                        <h3>Accessability</h3>
+                        <p>https://www.w3.org/</p>
+                </article>
+                <article class="card">
+                        <h3>Majority of public schools have physical barriers that limit access for people with disabilities: Report</h3>
+                        <p>https://abcnews.com/Politics/majority-public-schools-physical-barriers-limit-access-people/story?id=71897126</p>
+                </article>
+                <article class="card">
+                    <h3>What is Dyslexia?</h3>
+                    <p>https://ed.ted.com/lessons/what-is-dyslexia-kelli-sandman-hurley</p>
+                </article>
+                <article class="card">
+                    <h3>SaytheWord: A Disability Culture Commentary on the Erasure of "Disability"</h3>
+                    <p>https://ohiolink-belmont.primo.exlibrisgroup.com/permalink/01OHIOLINK_BELMONT/1e4klnk/cdi_apa_psycarticlescurrent_rep_64_2_111</p>               
+                </article>
+                <article class="card">
+                    <h3>Accessibility of education: Challenges faced by people with disabilities in the pursuit of fundamental rights</h3>
+                    <p>https://www.undp.org/european-union/stories/accessibility-education-challenges-faced-people-disabilities-pursuit-fundamental-rights</p>
+                </article>   
+                <article class="card">
+                    <h3>Disability and care: managers, employees and colleagues with impairments negotiating the social order of disability</h3>
+                    <p>https://journals-sagepub-com.belmont.ohionet.org/doi/10.1177/0950017015617677</p>
+                </article>
+                <article class="card">
+                    <h3>Barriers and Facilitators to Deaf Trauma Survivors’ Help-Seeking Behavior: Lessons for Behavioral Clinical Trials Research</h3>
+                    <p>https://pmc.ncbi.nlm.nih.gov/articles/PMC6083920/</p>
+                </article>     
+                <article class="card">
+                    <h3>Inclusion, accessibility and the importance of acknowledging invisible disabilities</h3>
+                    <p>https://www.perkins.org/resource/inclusion-accessibility-and-the-importance-of-acknowledging-invisible-disabilities/</p>
+                </article>   
+                <article class="card">
+                    <h3>What does this symbol actually mean?</h3>
+                    <p>https://ed.ted.com/lessons/what-does-this-symbol-actually-mean-adrian-treharne</p>
+                </article>    
+                <article class="card">
+                    <h3>Uncommon Accessibility Issues</h3>
+                    <p>https://accessibe.com/blog/uncommon-accessibility-issues</p>
+                </article> 
+                <article class="card">
+                    <h3>Understanding Disability</h3>
+                    <p>https://www.ala.org/sites/default/files/2024-05/LTCAccess1_Disability%20101.pdf</p>
+                </article>                                                                                                          
+            </div>
+                <script>
+                    const toggleButton = document.getElementById('dyslexia-toggle');
+
+                    // Load saved preference
+                    if (localStorage.getItem("dyslexicFont") === "enabled") {
+                        document.body.classList.add('OpenDyslexic');
+                        toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                    }
+
+                    // Toggle font on button click
+                    toggleButton.addEventListener("click", function() {
+                        document.body.classList.toggle("OpenDyslexic");
+
+                        if (document.body.classList.contains("OpenDyslexic")) {
+                            localStorage.setItem("dyslexicFont", "enabled");
+                            toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                        } else {
+                            localStorage.setItem("dyslexicFont", "disabled");
+                            toggleButton.textContent = "Enable Dyslexia-Friendly Font";
+                        }
+                    });
+                </script>
+        </body>
+                <p><a class="button" href="index.html">Back to Home</a></p>
+
+
+                <footer class="footer">
+                    <p>Access for All | Learning about accessability and inclusion</p>
+                    <p>
+                        This website was made as a project for a College Compisition 2 assignment
+                    </p>
+
+                    <p>                
+                        Read my research paper on what accessabilty is and why it's so important <b><a href="essay.html">here</a></b>
+                    </p>
+
+                    <p>
+                        learn more about me <b><a href="about-rui.html"> here </a></b>
+                    </p>
+                        <i><a href="links.html">information about links and sources used in my paper here</a></i>
+                    <p>
+                        <i>hey, tips how to better my website? Message me! Ruitarr08@gmail.com</i>
+                    </p>
+
+                </footer>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resources | Access for All</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="header-text">
+            <h1>Hey i'm Rui!</h1> 
+            <button id="dyslexia-toggle" type="button">
+                    Enable Dyslexia-Friendly Font
+                </button>
+        </header>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html">About Acessability</a>
+            <a href="index.html#disabilities">Disabilities</a>
+            <a href="what-can-i-do.html">What Can I Do?</a>
+            <a href="qna.html">Q&A</a>
+            <a href="resources.html">Resources</a>
+            <a href="donation.html">Donation Information</a>
+            <a href="room.html">No Decision Without Us</a>
+
+        </nav>
+
+    
+
+        
+
+        <div class="cards">
+
+                    <article class="card">
+                        <h3>Who Am I?</h3>
+                        <p>
+                           Im Rui, im 18 and i want to become a professional interpreter and disability advocate
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Why accessability is so important to me</h3>
+                        <p>
+                            I understand how feels to be unable to speak up for yourself. Not able to get the resources you need, or not aware of how to get them.
+                        
+                        </p>
+                        
+                    </article>
+
+                    <article class="card">
+                        <h3>My 'Why?'</h3>
+                        <p>
+                            I'm medically dignosed with ADHD, ASD, OCD, MS, and EDS. These are all
+                            something called 'invisible disabilities'. While I strive to advocate for equal oppertunity for phyical disabilities,
+                            im also very passionage about bringing awareness to invisible disabilities.
+                        </p>
+                    </article>
+                
+                    <article class="card">
+                            <h3>Where can you find me?</h3>
+                            <p>
+                                My email is below, and my @ on everything is "RuiStarrdust". 
+                                Feel free to reach out if you have questions or comments!
+                            </p>
+                    </article>
+
+                    <p><a class="button" href="index.html">Back to Home</a></p>  
+        </div>
+            <script>
+                const toggleButton = document.getElementById('dyslexia-toggle');
+
+                // Load saved preference
+                if (localStorage.getItem("dyslexicFont") === "enabled") {
+                    document.body.classList.add('OpenDyslexic');
+                    toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                }
+
+                // Toggle font on button click
+                toggleButton.addEventListener("click", function() {
+                    document.body.classList.toggle("OpenDyslexic");
+
+                    if (document.body.classList.contains("OpenDyslexic")) {
+                        localStorage.setItem("dyslexicFont", "enabled");
+                        toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                    } else {
+                        localStorage.setItem("dyslexicFont", "disabled");
+                        toggleButton.textContent = "Enable Dyslexia-Friendly Font";
+                    }
+                });
+            </script>
+    </body>
+    <footer class="footer">
+            <p>Access for All | Learning about accessability and inclusion</p>
+            <p>
+                This website was made as a project for a College Compisition 2 assignment
+            </p>
+
+
+
+            <p>                
+                Read my research paper on what accessabilty is and why it's so important <b><a href="essay.html">here</a></b>
+            </p>
+
+            <i><a href="links.html">information about links and sources used in my paper here</a></i>
+            <p>
+                <i>hey, tips how to better my website? Message me! Ruitarr08@gmail.com</i>
+            </p>
+
+    </footer>
+    
+</html>

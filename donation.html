@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resources | Access for All</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="header-text"> 
+            <h1> Donation Information</h1>
+            <button id="dyslexia-toggle" type="button">
+                    Enable Dyslexia-Friendly Font
+                </button>
+        </header>
+
+       <nav aria-label="Main navigation">
+            <a href="index.html#home">Home</a>
+            <a href="index.html">About Acessability</a>
+            <a href="index.html#disabilities">Disabilities</a>
+             <a href="what-can-i-do.html">What Can I Do?</a>
+            <a href="qna.html">Q&A</a>
+            <a href="resources.html">Resources</a>
+            <a href="donation.html">Donation Information</a>
+            <a href="room.html">No Decision Without Us</a>
+
+        </nav>
+        
+    
+    <section class="welcome">
+        <h2>Ways You Can Donate</h2>
+        <p>
+    There are many ways to donate to help people with disabilities. You can donate to organizations that support disability rights, accessibility initiatives, or provide resources for individuals with disabilities. Some organizations accept monetary donations, while others may accept donations of time, skills, or goods. It's important to research and choose reputable organizations that align with your values and goals for supporting the disability community.
+        </p>
+    </section>
+    <section class="welcome">
+        <h2>Orgnizations</h2>
+        <p>
+    Some well-known organizations that accept donations for disability support include the National Disability Rights Network (NDRN), the American Association of People with Disabilities (AAPD), and the Special Olympics. Additionally, local disability advocacy groups and community organizations may also welcome donations to support their programs and services. Always verify the legitimacy of the organization before making a donation, and consider reaching out to them directly to learn more about how your contribution can make a meaningful impact.
+        </p>
+    </section>  
+    <section class="welcome">
+        <h2> Remember...</h2>
+        <p>
+    Remember that donations can take many forms, including financial contributions, volunteering your time, or providing resources and support to individuals with disabilities. Every contribution, no matter how small, can help create a more inclusive and accessible world for people with disabilities.   
+        </p>
+    </section> 
+    <section class="welcome">
+        <h2>Additional Resources</h2>
+        <p>
+    If you're looking for more information on how to support people with disabilities, consider exploring the following resources:
+    <ul>
+        <li><a href="https://www.ndrn.org/">National Disability Rights Network (NDRN)</a></li>
+        <li><a href="https://www.aapd.com/">American Association of People with Disabilities (AAPD)</a></li>
+        <li><a href="https://www.specialolympics.org/">Special Olympics</a></li>     
+    </ul>
+        </p>
+    </section>
+    <script>
+                const toggleButton = document.getElementById('dyslexia-toggle');
+
+                // Load saved preference
+                if (localStorage.getItem("dyslexicFont") === "enabled") {
+                    document.body.classList.add('OpenDyslexic');
+                    toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                }
+
+                // Toggle font on button click
+                toggleButton.addEventListener("click", function() {
+                    document.body.classList.toggle("OpenDyslexic");
+
+                    if (document.body.classList.contains("OpenDyslexic")) {
+                        localStorage.setItem("dyslexicFont", "enabled");
+                        toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                    } else {
+                        localStorage.setItem("dyslexicFont", "disabled");
+                        toggleButton.textContent = "Enable Dyslexia-Friendly Font";
+                    }
+                });
+            </script>
+</body>
+
+    <p><a class="button" href="index.html">Back to Home</a></p>
+
+
+ 
+
+</style>
+
+
+
+    <footer class="footer">
+            <p>Access for All | Learning about accessability and inclusion</p>
+            <p>
+                This website was made as a project for a College Compisition 2 assignment
+            </p>
+
+
+
+            <p>                
+                Read my research paper on what accessabilty is and why it's so important <b><a href="essay.html">here</a></b>
+            </p>
+
+            <p>
+                learn more about me <b><a href="about-rui.html"> here </a></b>
+            </p>
+            <i><a href="links.html">information about links and sources used in my paper here</a></i>
+            <p>
+                <i>hey, tips how to better my website? Message me! Ruitarr08@gmail.com</i>
+            </p>
+
+        </footer>

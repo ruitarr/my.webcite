@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Access for All</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+
+            <h1><strong><b>Accessability for ALL</b></strong></h1>
+            <p><b>Understanding Disabilities. Creating inclusion.</p></b>
+        
+                <button id="dyslexia-toggle" type="button">
+                    Enable Dyslexia-Friendly Font
+                </button>
+
+        </header>
+    
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Acessability</a>
+            <a href="#disabilities">Disabilities</a>
+            <a href="what-can-i-do.html">What Can I Do?</a>
+            <a href="qna.html">Q&A</a>
+            <a href="resources.html">Resources</a>
+            <a href="donation.html">Donation Information</a>
+            <a href="room.html">No Decision Without Us</a>
+
+        </nav>
+        
+
+        
+ <div class="video-player">
+    <iframe 
+        src="https://www.youtube.com/embed/wZnq04yP8-I?si=rWUJrsvG7SuVwDFM"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+
+        <main id="home">
+
+            <section class="welcome">
+                <h2>Accessability Matters</h2>
+                <p>
+                    Accessability means creating envierments, technology, 
+                    and exsperences that people with disabilities can use. 
+                    Everyone deserves the opportunity to partisipate. 
+                </p>
+                <a class="button" href="#disabilities"> Explore Disabilities</a>
+                <a class="button" href="why.html"> Why Accessability is Important</a>
+                
+            </section>
+
+            <section id="about">
+                <h2>What is accessability?</h2>
+                <p>
+                    Accessability is removing phyical and non phyical barriers
+                    so people with disabilities can paartisapate in everyday
+                    life. This can includeramps, captions, screen readers, 
+                    clear comunication, and sensory-friendly spaces.
+                </p>
+            </section>
+            <section id="disabilities">
+                <h2>Exsplore Different Disabilities</h2>
+                <p>
+                    Learn about different disabilities, the barriers people
+                    may exsperence, and ways to make the world more inclusive.
+                </p>
+                <div class="cards">
+
+                    <article class="card">
+                        <h3>Phyical Disabilites</h3>
+                        <p>
+                            Learn about mobility, phyical access,
+                            and removing environmental barriers.
+                        </p>
+                        <a class="button" href="disabilities.html#phyical">
+                            Learn More
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Visual Disabilities</h3>
+                        <p>
+                            Explore blindness, low vision, and
+                            accessable visual information.
+                        </p>
+                        <a class="button" href="disabilities.html#visual">
+                            Learn More
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Hearing Disabilities</h3>
+                        <p>
+                            Understand Deafness, hearing loss, 
+                            and accessiable communication.
+                        </p>
+                        <a class="button" href="disabilities.html#hearing">
+                            Learn More
+                        </a>
+                    </article>
+
+                        <article class="card">
+                            <h3>Neurodevelopmental Disabilities</h3>
+                            <p>
+                                Learn about autism, ADHD, and different
+                                ways people prosess information.
+                            </p>
+                            <a class="button" href="disabilities.html#neurodevelopmental">
+                                Learn More
+                            </a>
+                        </article>
+
+                </div>
+            </section>
+
+            <section>
+                <h2>Take Action and Find Support</h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>What Can I Do?</h3>
+                        <p>
+                            Discover everyday actions you can take to make
+                            your school, workspace, community, and online
+                            spaces more inclusive.
+                        </p>
+                        <a class="button" href="what-can-i-do.html">
+                            Take actions
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Accessability Resources</h3>
+                        <p>
+                            Exsplore assistive technology, communication aids,
+                            mobility tools, and resourses for finding support.
+                        </p>
+                        <a class="button" href="resources.html">
+                            Explore Resources
+                        </a>
+                    </article>
+                </div>
+            </section>
+        </main>
+        
+        
+
+<div id="welcome-popup" class="popup-overlay">
+
+    <div class="popup-box">
+
+        <button class="popup-close" onclick="closePopup()">
+            &times;
+        <h2>Hey, dont feel like reading? Heres a summary of the site</h2>
+        <a href="why.html" class="popup-button">
+            See Summary
+        </a>
+        </button>
+    </div>
+</div>
+
+
+        <footer class="footer">
+            <p>Access for All | Learning about accessability and inclusion</p>
+            <p>
+                This website was made as a project for a College Compisition 2 assignment
+            </p>
+
+
+
+            <p>                
+                Read my research paper on what accessabilty is and why it's so important <b><a href="essay.html">here</a></b>
+            </p>
+
+            <p>
+                learn more about me <b><a href="about-rui.html"> here </a></b>
+            </p>
+
+          <i><a href="links.html">information about links and sources used in my paper here</a></i>
+            <p>
+                <i>hey, tips how to better my website? Message me! Ruitarr08@gmail.com</i>
+            </p>
+        </footer>
+            <script>
+                const toggleButton = document.getElementById('dyslexia-toggle');
+
+                // Load saved preference
+                if (localStorage.getItem("dyslexicFont") === "enabled") {
+                    document.body.classList.add('OpenDyslexic');
+                    toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                }
+
+                // Toggle font on button click
+                toggleButton.addEventListener("click", function() {
+                    document.body.classList.toggle("OpenDyslexic");
+
+                    if (document.body.classList.contains("OpenDyslexic")) {
+                        localStorage.setItem("dyslexicFont", "enabled");
+                        toggleButton.textContent = "Disable Dyslexia-Friendly Font";
+                    } else {
+                        localStorage.setItem("dyslexicFont", "disabled");
+                        toggleButton.textContent = "Enable Dyslexia-Friendly Font";
+                    }
+                });
+            </script>
+
+     </body>   
+    <script>
+
+     document.addEventListener("DOMContentLoaded", function() {
+        document.getElementById("welcome-popup").style.display = "flex";
+     });
+
+        function closePopup() {
+        document.getElementById("welcome-popup").style.display = "none";
+        }
+    </script>
+    
+ </html>
